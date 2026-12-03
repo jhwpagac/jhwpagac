@@ -4,6 +4,7 @@ Použitie: python3 build_page.py <výstup.html>   – najnovšie animácie patri
 import base64, html, os, sys
 R = os.path.dirname(os.path.abspath(__file__)) + "/"
 ITEMS = [
+  ("Autofólie ZUZI – Pýtajte sa, čo záruka naozaj kryje", "8,7 s · 1080×1920 · zelené pozadie · Montserrat · žltnutie, praskanie, odlupovanie, kto za ňou stojí", "autofolie-zuzi/zaruka_autofolie_zuzi_zelene_pozadie.mp4", "zaruka_autofolie_zuzi.mp4"),
   ("Autofólie ZUZI – životnosť PPF fólie (4 boxy)", "10,3 s · 1080×1920 · zelené pozadie · slnko, teplo a mráz, soľ, ako sa k autu správate", "autofolie-zuzi/ppf_zivotnost_autofolie_zuzi_zelene_pozadie.mp4", "ppf_zivotnost_autofolie_zuzi.mp4"),
   ("Autofólie ZUZI – CAR WRAP (text)", "5 s · 1080×1920 · zelené pozadie · nápis sa „obalí“ fóliou + logo zdola", "autofolie-zuzi/carwrap_autofolie_zuzi_zelene_pozadie.mp4", "carwrap_autofolie_zuzi.mp4"),
   ("Araver – 3 červené boxy: poistenie, servis, cestná daň", "6,3 s · zelené pozadie · boxy vybehnú po 1 sekunde", "araver-ponuka/araver_ponuka_3_boxy_zelene_pozadie.mp4", "araver_ponuka_3_boxy.mp4"),
