@@ -1,34 +1,31 @@
-# Karusel – Škoda Fabia (výpredaj do 18. 12.)
+# Karusel – Škoda Fabia výpredaj (Meta Ads Manager)
+UTM ku každému linku: ?utm_source=facebook&utm_medium=paid&utm_campaign=skoda_vypredaj_fabia&utm_content=karta1 … karta7
 
-Formát: Karusel · 1080 × 1080 · CTA: **Zistiť viac** · koniec kampane 18. 12. 2026
-UTM: ?utm_source=facebook&utm_medium=paid&utm_campaign=skoda_vypredaj_fabia
+| Karta | Nadpis | Popis | Link |
+|---|---|---|---|
+| 1 – hook | Škoda Fabia skladom od 15 750 € | Výpredaj len do 18. 12. | https://www.araver.sk/auta/skoda/fabia |
+| 2 | Fabia 1.0 MPI Essence, 15 750 € | Zľava 2 140 € · Trenčín | https://www.araver.sk/auta/skoda-fabia-1-0-mpi-essence.a-33133.html |
+| 3 | Fabia 1.0 MPI Essence, 15 770 € | Zľava 2 322 € · Trenčín, Bratislavská | https://www.araver.sk/auta/skoda-fabia-1-0-mpi-essence.a-33051.html |
+| 4 | Fabia 1.0 TSI Extra Plus, 17 900 € | Zľava 2 623 € · Nové Mesto n. V. | https://www.araver.sk/auta/skoda-fabia-1-0-tsi-extra-plus.a-34099.html |
+| 5 | Fabia 1.0 TSI Extra Plus, 18 300 € | Zľava 2 543 € · Piešťany | https://www.araver.sk/auta/skoda-fabia-1-0-tsi-extra-plus.a-33881.html |
+| 6 | Fabia 1.0 TSI Extra Plus DSG, 19 800 € | Zľava 2 748 € · Nové Zámky | https://www.araver.sk/auta/skoda-fabia-1-0-tsi-extra-plus.a-36009.html |
+| 7 – CTA | Nevybrali ste si? Pozrite všetky Fabie | Plná nádrž + e-známka navyše | https://www.araver.sk/auta/skoda/fabia |
 
-## Primárny text – variant A
-Škoda Fabia na každej našej pobočke 🚗
-Vo výpredaji už od 15 750 €, skladom a na okamžitý odber v Trenčíne, Novom Meste n. V., Piešťanoch aj Nových Zámkoch.
+Titulok: Škoda Fabia skladom, ihneď k odberu · Popis: Zľavy až 2 748 € · Tlačidlo: Zistiť viac
 
-Navyše do konca roka:
+## Primárny text A
+Škoda Fabia skladom – nové auto ešte pred Vianocami 🎄
+Výpredaj skladových Fabií v ARAVERI: už od 15 750 €, so zľavou až 2 748 € a bez čakania na výrobu.
+
+📍 Trenčín · Nové Mesto nad Váhom · Piešťany · Nové Zámky
+
+K novej Fabii navyše:
 ⛽ plná nádrž
 🛣️ ročná diaľničná e-známka
 🪪 registrácia vozidla
 🛡️ 5 rokov záruky
 
-Výpredajové ceny platia pri odbere do 18. 12. 👉 Potiahnite a nájdite Fabiu najbližšie k vám.
+Výpredajové ceny platia len pri odbere do 18. 12. 👉 Potiahnite a nájdite Fabiu najbližšie k vám.
 
-## Primárny text – variant B (kratší)
-Fabia od 15 750 € a k tomu plná nádrž aj e-známka zadarmo ⛽ Vyberte si z našich 5 pobočiek. Výpredaj platí len do 18. 12.
-
-## Karty
-| # | Obrázok | Nadpis | Popis | URL |
-|---|---|---|---|---|
-| 1 | fabia_karta_1.jpg | Škoda Fabia už od 15 750 € | Na každej našej pobočke | https://www.araver.sk/akcie/mimoriadna-ponuka-vozidiel-skoda.s-720.html |
-| 2 | fabia_karta_2.jpg | Fabia 1.0 MPI Essence za 15 750 € | Zľava 2 140 € · ARAVER Trenčín | https://www.araver.sk/auta/skoda-fabia-1-0-mpi-essence.a-33133.html |
-| 3 | fabia_karta_3.jpg | Fabia 1.0 MPI Essence za 15 770 € | Zľava 2 322 € · Prvý Trenčiansky autoservis | https://www.araver.sk/auta/skoda-fabia-1-0-mpi-essence.a-33051.html |
-| 4 | fabia_karta_4.jpg | Fabia 1.0 TSI Extra Plus za 17 900 € | Zľava 2 623 € · Prvý Novomestský autoservis | https://www.araver.sk/auta/skoda-fabia-1-0-tsi-extra-plus.a-34099.html |
-| 5 | fabia_karta_5.jpg | Fabia 1.0 TSI Extra Plus za 18 300 € | Zľava 2 543 € · ARAVER Piešťany | https://www.araver.sk/auta/skoda-fabia-1-0-tsi-extra-plus.a-33881.html |
-| 6 | fabia_karta_6.jpg | Fabia 1.0 TSI Extra Plus za 19 800 € | Zľava 2 748 € · ARAVER Nové Zámky | https://www.araver.sk/auta/skoda-fabia-1-0-tsi-extra-plus.a-36009.html |
-| 7 | fabia_karta_7.jpg | Plná nádrž + e-známka navyše | Škoda Ponuka roka | https://www.araver.sk/akcie/skoda-ponuka-roka.s-1475.html |
-
-## Nastavenia
-- Vypnúť „Automaticky zobraziť najvýkonnejšie karty ako prvé“
-- Publikum: okolie pobočiek ARAVER (Trenčín, Nové Mesto n. V., Piešťany, Nové Zámky), 25+
+## Primárny text B
+Hľadáte prvé auto alebo druhé auto do rodiny? Škoda Fabia skladom od 15 750 € 🚗 Benzín, manuál aj automat, viac farieb. Plná nádrž a e-známka navyše. Len do 18. 12.
