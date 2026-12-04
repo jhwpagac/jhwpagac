@@ -31,7 +31,7 @@ Navyše do konca roka:
 | 7 | superb_karta_7.jpg | Superb Combi 2.0 TDI Top Selection 4x4 za 49 490 € | Zľava 9 626 € · Prvý Novomestský autoservis | https://www.araver.sk/auta/skoda-superb-combi-2-0-tdi-top-selection-4x4.a-32605.html |
 | 8 | superb_karta_8.jpg | Superb 2.0 TSI Sportline 4x4 za 49 999 € | Zľava 13 799 € · ARAVER Piešťany | https://www.araver.sk/auta/skoda-superb-2-0-tsi-sportline-4x4.a-31669.html |
 | 9 | superb_karta_9.jpg | Superb Combi 2.0 TDI L&K 4x4 za 54 300 € | Zľava 11 091 € · Prvý Trenčiansky autoservis | https://www.araver.sk/auta/skoda-superb-combi-2-0-tdi-l-k-4x4.a-34999.html |
-| 10 | superb_karta_10.jpg | Superb Combi 2.0 TDI L&K 4x4 za 54 990 € | Zľava 9 759 € · ARAVER Nové Zámky | https://www.araver.sk/auta/skoda-superb-combi-2-0-tdi-l-k-4x4.a-33949.html |
+| 10 | superb_karta_10.jpg | Nevybrali ste si? Pozrite si celú ponuku | Výpredaj do 18. 12. | https://www.araver.sk/auta/skoda/superb |
 
 ## Nastavenia
 - 10 kariet je maximum: úvodná karta + 9 Superbov; výhody Ponuky roka sú v primárnom texte

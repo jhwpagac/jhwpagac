@@ -9,7 +9,8 @@ UTM ku každému linku: ?utm_source=facebook&utm_medium=paid&utm_campaign=skoda_
 | 4 | Fabia 1.0 TSI Extra Plus, 17 900 € | Zľava 2 623 € · Nové Mesto n. V. | https://www.araver.sk/auta/skoda-fabia-1-0-tsi-extra-plus.a-34099.html |
 | 5 | Fabia 1.0 TSI Extra Plus, 18 300 € | Zľava 2 543 € · Piešťany | https://www.araver.sk/auta/skoda-fabia-1-0-tsi-extra-plus.a-33881.html |
 | 6 | Fabia 1.0 TSI Extra Plus DSG, 19 800 € | Zľava 2 748 € · Nové Zámky | https://www.araver.sk/auta/skoda-fabia-1-0-tsi-extra-plus.a-36009.html |
-| 7 – CTA | Nevybrali ste si? Pozrite všetky Fabie | Plná nádrž + e-známka navyše | https://www.araver.sk/auta/skoda/fabia |
+| 7 | Plná nádrž + e-známka navyše | Škoda Ponuka roka | https://www.araver.sk/auta/skoda/fabia |
+| 8 – CTA | Nevybrali ste si? Pozrite si celú ponuku | Výpredaj do 18. 12. | https://www.araver.sk/auta/skoda/fabia |
 
 Titulok: Škoda Fabia skladom, ihneď k odberu · Popis: Zľavy až 2 748 € · Tlačidlo: Zistiť viac
 
