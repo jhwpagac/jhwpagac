@@ -4,7 +4,7 @@ UTM: ?utm_source=facebook&utm_medium=paid&utm_campaign=skoda_vypredaj_superb&utm
 
 | Karta | Nadpis | Popis | Link |
 |---|---|---|---|
-| 1 – hook | Škoda Superb skladom od 35 000 € | Zľavy až 13 799 € | https://www.araver.sk/auta/skoda/superb |
+| 1 – hook | Výpredaj Škoda Superb a Superb Combi | Zľavy až 13 799 € | https://www.araver.sk/auta/skoda/superb |
 | 2 | Superb 1.5 TSI Selection, 35 000 € | Zľava 7 961 € · Trenčín, Bratislavská | https://www.araver.sk/auta/skoda-superb-1-5-tsi-selection.a-34715.html |
 | 3 | Superb 1.5 TSI Selection, 35 890 € | Zľava 7 500 € · Piešťany | https://www.araver.sk/auta/skoda-superb-1-5-tsi-selection.a-34569.html |
 | 4 | Superb PHEV Top Selection, 39 990 € | Zľava 13 758 € · Trenčín | https://www.araver.sk/auta/skoda-superb-1-5-tsi-phev-top-selection.a-31873.html |
